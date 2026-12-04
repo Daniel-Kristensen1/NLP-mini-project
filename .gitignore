@@ -1,5 +1,5 @@
-# Downloaded pretrained models
-/models/
+# Downloaded pretrained models (at any directory level)
+models/
 
 # Locally trained models, tokenizers and checkpoints
 /bert_authorship/
